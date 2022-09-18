@@ -1,1 +1,0 @@
-Automate Testing creation & scope guideline
